@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.png
+botseal_config.json
+debug_view.png
+potion_template.png
